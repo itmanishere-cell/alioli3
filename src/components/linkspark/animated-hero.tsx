@@ -12,9 +12,11 @@ const headline = "LinkSpark";
 const tagline = "Elegance in every click. Your digital storefront, perfected.";
 
 export function AnimatedHero() {
+  const [isMounted, setIsMounted] = useState(false);
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
 
   useEffect(() => {
+    setIsMounted(true);
     const handleMouseMove = (event: MouseEvent) => {
       setMousePosition({ x: event.clientX, y: event.clientY });
     };
@@ -27,7 +29,9 @@ export function AnimatedHero() {
   }, []);
 
   const parallaxStyle = (factor: number) => {
-    if (typeof window === "undefined") return {};
+    if (!isMounted) {
+      return {};
+    }
     const x = (mousePosition.x - window.innerWidth / 2) * factor;
     const y = (mousePosition.y - window.innerHeight / 2) * factor;
     return {
