@@ -17,7 +17,7 @@ const links: { label: string; href: string; Icon: LucideIcon; customClasses?: st
     label: 'Telegram',
     href: 'https://t.me/your-username',
     Icon: Send,
-    customClasses: 'bg-blue-500 hover:bg-blue-600 text-white',
+    customClasses: 'bg-blue-500 hover:bg-blue-600 text-white rounded-[15px]',
   },
   {
     label: 'Instagram',
@@ -28,7 +28,7 @@ const links: { label: string; href: string; Icon: LucideIcon; customClasses?: st
     label: 'WhatsApp',
     href: 'https://wa.me/15551234567', // Use your full phone number with country code
     Icon: MessageCircle,
-    customClasses: 'bg-green-500 hover:bg-green-600 text-white',
+    customClasses: 'bg-green-500 hover:bg-green-600 text-white rounded-[15px]',
   },
 ];
 
