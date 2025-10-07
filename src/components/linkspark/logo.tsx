@@ -20,7 +20,7 @@ export function Logo() {
         y="50%"
         dominantBaseline="middle"
         textAnchor="middle"
-        fontFamily="Inter, sans-serif"
+        fontFamily="Vazirmatn, sans-serif"
         fontSize="32"
         fontWeight="bold"
         fill="url(#logo-gradient)"
