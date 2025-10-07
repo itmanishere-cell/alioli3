@@ -43,8 +43,8 @@ export default function LinkSparkPage() {
         <div className="w-full max-w-md mx-auto space-y-8">
           <Header />
           <AnimatedHero />
-          <ImageCarousel />
           <LinkCards />
+          <ImageCarousel />
           <InfoPanel />
           <footer className="text-center text-xs text-muted-foreground pt-8 pb-4">
             <p>&copy; {new Date().getFullYear()} Your Company Name. All Rights Reserved.</p>
