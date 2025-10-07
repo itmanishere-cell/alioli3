@@ -1,4 +1,5 @@
 import { Send, Instagram, MessageCircle, ChevronRight, type LucideIcon } from 'lucide-react';
+import { cn } from '@/lib/utils';
 import type { ElementType } from 'react';
 
 // ============================================================================
@@ -9,14 +10,14 @@ import type { ElementType } from 'react';
 // - `href`: The URL the card links to.
 // - `Icon`: The icon from `lucide-react` to display.
 //           (Import new icons from 'lucide-react' as needed).
-// - `iconColor`: (Optional) A specific color for the icon.
+// - `customClasses`: (Optional) Add custom Tailwind classes for specific links.
 // ============================================================================
-const links: { label: string; href: string; Icon: LucideIcon; iconColor?: string }[] = [
+const links: { label: string; href: string; Icon: LucideIcon; customClasses?: string }[] = [
   {
     label: 'Telegram',
     href: 'https://t.me/your-username',
     Icon: Send,
-    iconColor: 'text-blue-500',
+    customClasses: 'bg-blue-500 hover:bg-blue-600 text-white',
   },
   {
     label: 'Instagram',
@@ -27,7 +28,7 @@ const links: { label: string; href: string; Icon: LucideIcon; iconColor?: string
     label: 'WhatsApp',
     href: 'https://wa.me/15551234567', // Use your full phone number with country code
     Icon: MessageCircle,
-    iconColor: 'text-green-500',
+    customClasses: 'bg-green-500 hover:bg-green-600 text-white',
   },
 ];
 
@@ -38,19 +39,43 @@ export function LinkCards() {
         Social and Contact Links
       </h2>
       <div className="flex flex-col gap-4">
-        {links.map(({ label, href, Icon, iconColor }) => (
-          <a
-            key={href}
-            href={href}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="glass-card group p-4 flex items-center transition-all duration-300 hover:scale-105 hover:border-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
-          >
-            <Icon className={`h-6 w-6 mr-4 ${iconColor || 'text-primary'}`} aria-hidden="true" />
-            <span className="flex-grow text-foreground font-medium">{label}</span>
-            <ChevronRight className="h-5 w-5 text-muted-foreground transition-transform group-hover:translate-x-1 group-hover:text-accent" />
-          </a>
-        ))}
+        {links.map(({ label, href, Icon, customClasses }) => {
+          const isCustom = !!customClasses;
+          return (
+            <a
+              key={href}
+              href={href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={cn(
+                "group p-4 flex items-center transition-all duration-300 hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background",
+                isCustom
+                  ? cn(customClasses, 'border-transparent')
+                  : "glass-card hover:border-accent"
+              )}
+            >
+              <Icon
+                className={cn(
+                  "h-6 w-6 mr-4",
+                  isCustom ? 'text-white' : 'text-primary'
+                )}
+                aria-hidden="true"
+              />
+              <span className={cn(
+                "flex-grow font-medium",
+                isCustom ? 'text-white' : 'text-foreground'
+              )}>
+                {label}
+              </span>
+              <ChevronRight
+                className={cn(
+                  "h-5 w-5 transition-transform group-hover:translate-x-1",
+                  isCustom ? 'text-white/70 group-hover:text-white' : 'text-muted-foreground group-hover:text-accent'
+                )}
+              />
+            </a>
+          );
+        })}
       </div>
     </section>
   );

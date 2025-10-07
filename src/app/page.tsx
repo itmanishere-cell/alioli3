@@ -44,8 +44,8 @@ export default function LinkSparkPage() {
           <Header />
           <AnimatedHero />
           <LinkCards />
-          <ImageCarousel />
           <InfoPanel />
+          <ImageCarousel />
           <footer className="text-center text-xs text-muted-foreground pt-8 pb-4">
             <p>&copy; {new Date().getFullYear()} Your Company Name. All Rights Reserved.</p>
             <p className="mt-1">Powered by LinkSpark</p>

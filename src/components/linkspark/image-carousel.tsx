@@ -65,8 +65,8 @@ export function ImageCarousel() {
             </CarouselItem>
           ))}
         </CarouselContent>
-        <CarouselPrevious className={cn("neumorphic-button !h-10 !w-10 !rounded-full absolute !left-3")} />
-        <CarouselNext className={cn("neumorphic-button !h-10 !w-10 !rounded-full absolute !right-3")} />
+        <CarouselPrevious className={cn("!h-10 !w-10 !rounded-full absolute !left-3 bg-background/50 hover:bg-background/80 border-none shadow-none")} />
+        <CarouselNext className={cn("!h-10 !w-10 !rounded-full absolute !right-3 bg-background/50 hover:bg-background/80 border-none shadow-none")} />
 
         <div className="absolute bottom-4 left-1/2 -translate-x-1/2 flex space-x-2">
             {images.map((_, index) => (
