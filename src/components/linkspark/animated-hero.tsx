@@ -1,0 +1,65 @@
+"use client";
+
+import { cn } from "@/lib/utils";
+import { useEffect, useState } from "react";
+
+// ============================================================================
+// CUSTOMIZATION: Hero Text
+// ============================================================================
+// Change the `headline` and `tagline` below to fit your brand.
+// ============================================================================
+const headline = "LinkSpark";
+const tagline = "Elegance in every click. Your digital storefront, perfected.";
+
+export function AnimatedHero() {
+  const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
+
+  useEffect(() => {
+    const handleMouseMove = (event: MouseEvent) => {
+      setMousePosition({ x: event.clientX, y: event.clientY });
+    };
+
+    window.addEventListener("mousemove", handleMouseMove);
+
+    return () => {
+      window.removeEventListener("mousemove", handleMouseMove);
+    };
+  }, []);
+
+  const parallaxStyle = (factor: number) => {
+    if (typeof window === "undefined") return {};
+    const x = (mousePosition.x - window.innerWidth / 2) * factor;
+    const y = (mousePosition.y - window.innerHeight / 2) * factor;
+    return {
+      transform: `translate3d(${x}px, ${y}px, 0)`,
+    };
+  };
+
+  return (
+    <section
+      aria-labelledby="hero-headline"
+      className={cn(
+        "glass-card relative flex h-64 w-full items-center justify-center overflow-hidden p-6 text-center"
+      )}
+    >
+      <div
+        aria-hidden="true"
+        className="absolute inset-0 transition-transform duration-500 ease-out"
+        style={parallaxStyle(-0.02)}
+      >
+        <div className="absolute -inset-10 bg-[radial-gradient(circle_at_50%_50%,_hsl(var(--primary)/0.2),_transparent_70%)] opacity-50"></div>
+      </div>
+      <div className="relative z-10">
+        <h1
+          id="hero-headline"
+          className="text-4xl md:text-5xl font-bold tracking-tight text-foreground"
+        >
+          {headline}
+        </h1>
+        <p className="mt-4 max-w-xs text-sm md:text-base text-foreground/80">
+          {tagline}
+        </p>
+      </div>
+    </section>
+  );
+}

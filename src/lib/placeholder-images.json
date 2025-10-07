@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "carousel-1",
+      "description": "Abstract purple and blue glowing lights forming a wave-like pattern in the dark.",
+      "imageUrl": "https://picsum.photos/seed/101/800/600",
+      "imageHint": "abstract purple"
+    },
+    {
+      "id": "carousel-2",
+      "description": "A modern and minimalist architectural detail with clean lines and soft shadows.",
+      "imageUrl": "https://picsum.photos/seed/102/800/600",
+      "imageHint": "minimalist architecture"
+    },
+    {
+      "id": "carousel-3",
+      "description": "Close-up of a luxurious textured fabric, possibly silk or satin, in a soft lavender color.",
+      "imageUrl": "https://picsum.photos/seed/103/800/600",
+      "imageHint": "luxury fabric"
+    },
+    {
+      "id": "carousel-4",
+      "description": "A serene natural landscape with misty mountains at sunrise, in purple and pink hues.",
+      "imageUrl": "https://images.unsplash.com/photo-1759172940136-5ac53db06a3f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzZXJlbmUlMjBsYW5kc2NhcGV8ZW58MHx8fHwxNzU5NzYzMTkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "serene landscape"
+    }
+  ]
 }
