@@ -14,7 +14,7 @@ export const pageData = {
   // The profile image that appears at the top of the page.
   // ============================================================================
   header: {
-    profileImageUrl: "https://images.unsplash.com/photo-1724435811349-32d27f4d5806?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwcm9maWxlJTIwYXZhdGFyfGVufDB8fHx8MTc1OTc3NDY5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+    profileImageUrl: "https://iili.io/K8hABC7.png",
     logoText: "Zeroma",
   },
 
