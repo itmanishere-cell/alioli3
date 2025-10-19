@@ -14,8 +14,8 @@ export const pageData = {
   // The main headline and tagline for your page.
   // ============================================================================
   hero: {
-    headline: "LinkSpark",
-    tagline: "Elegance in every click. Your digital storefront, perfected.",
+    headline: "Zeroma",
+    tagline: "Zero limits. Infinite style — Ziroma",
   },
 
   // ============================================================================
@@ -51,7 +51,7 @@ export const pageData = {
   // Your business description, address, and phone number.
   // ============================================================================
   info: {
-    description: "Crafting unique digital experiences with passion and precision. We are a creative studio focused on modern design and accessible user experiences.",
+    description: "",
     address: "123 Luxury Lane, Metropolis, 10101",
     phone: "+1 (555) 123-4567",
     phoneHref: "+15551234567"
