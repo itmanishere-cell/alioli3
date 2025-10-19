@@ -15,19 +15,21 @@ export function Logo({ text = "LinkSpark" }: { text?: string }) {
           <stop offset="1" stopColor="hsl(var(--accent))" />
         </linearGradient>
       </defs>
-      <text
-        x="50%"
-        y="50%"
-        dominantBaseline="middle"
-        textAnchor="middle"
-        className="font-logo"
-        fontSize="40"
-        fontWeight="normal"
-        fill="url(#logo-gradient)"
-        letterSpacing="0"
-      >
-        {text}
-      </text>
+      {text && (
+        <text
+          x="50%"
+          y="50%"
+          dominantBaseline="middle"
+          textAnchor="middle"
+          className="font-logo"
+          fontSize="40"
+          fontWeight="normal"
+          fill="url(#logo-gradient)"
+          letterSpacing="0"
+        >
+          {text}
+        </text>
+      )}
     </svg>
   );
 }
