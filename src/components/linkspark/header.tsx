@@ -8,17 +8,17 @@ import { Logo } from './logo';
 // The header section of the page contains the logo.
 // To replace the placeholder logo, edit the SVG content in:
 // `src/components/linkspark/logo.tsx`
-// The profile image can be changed in `src/lib/linkspark-data.ts`.
+// The profile image and logo text can be changed in `src/lib/linkspark-data.ts`.
 // ============================================================================
 export function Header() {
-  const profileImage = pageData.header.profileImageUrl;
+  const { profileImageUrl, logoText } = pageData.header;
 
   return (
     <header className="w-full flex flex-col items-center space-y-4">
-      {profileImage && (
+      {profileImageUrl && (
          <div className="relative h-24 w-24">
             <Image
-                src={profileImage}
+                src={profileImageUrl}
                 alt="Profile Avatar"
                 width={96}
                 height={96}
@@ -29,7 +29,7 @@ export function Header() {
       )}
       <div className="flex justify-center" aria-label="LinkSpark Logo">
         <div className="h-10 w-auto">
-          <Logo />
+          <Logo text={logoText} />
         </div>
       </div>
     </header>

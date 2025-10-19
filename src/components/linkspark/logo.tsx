@@ -1,4 +1,4 @@
-export function Logo() {
+export function Logo({ text = "LinkSpark" }: { text?: string }) {
   return (
     <svg
       width="100%"
@@ -26,7 +26,7 @@ export function Logo() {
         fill="url(#logo-gradient)"
         letterSpacing="-1.5"
       >
-        LinkSpark
+        {text}
       </text>
     </svg>
   );
