@@ -54,10 +54,10 @@ export function AnimatedHero() {
       >
         <div className="absolute -inset-10 bg-[radial-gradient(circle_at_50%_50%,_hsl(var(--primary)/0.2),_transparent_70%)] opacity-50"></div>
       </div>
-      <div className="relative z-10">
+      <div className="relative z-10 flex flex-col items-center">
         <h1
           id="hero-headline"
-          className="font-headline text-8xl md:text-9xl font-bold tracking-tight text-foreground"
+          className="font-headline text-7xl md:text-8xl font-bold tracking-tight text-foreground"
         >
           {headline}
         </h1>
