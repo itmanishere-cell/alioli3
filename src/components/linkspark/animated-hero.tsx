@@ -61,7 +61,7 @@ export function AnimatedHero() {
         >
           {headline}
         </h1>
-        <p className="mt-4 max-w-xs text-base md:text-lg text-foreground/80 font-body">
+        <p className="mt-4 max-w-xs text-lg md:text-xl text-foreground/80 font-body">
           {tagline}
         </p>
       </div>

@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { pageData } from "@/lib/linkspark-data";
 import { Logo } from './logo';
 
 // ============================================================================
@@ -8,18 +8,18 @@ import { Logo } from './logo';
 // The header section of the page contains the logo.
 // To replace the placeholder logo, edit the SVG content in:
 // `src/components/linkspark/logo.tsx`
+// The profile image can be changed in `src/lib/linkspark-data.ts`.
 // ============================================================================
 export function Header() {
-  const profileImage = PlaceHolderImages.find(img => img.id === 'profile-avatar');
+  const profileImage = pageData.header.profileImageUrl;
 
   return (
     <header className="w-full flex flex-col items-center space-y-4">
       {profileImage && (
          <div className="relative h-24 w-24">
             <Image
-                src={profileImage.imageUrl}
-                alt={profileImage.description}
-                data-ai-hint={profileImage.imageHint}
+                src={profileImage}
+                alt="Profile Avatar"
                 width={96}
                 height={96}
                 className="rounded-full object-cover border-4 border-background shadow-lg"
