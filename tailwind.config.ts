@@ -10,8 +10,8 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        body: ['Vazirmatn', 'sans-serif'],
-        headline: ['Archivo Black', 'sans-serif'],
+        body: ['Roboto', 'sans-serif'],
+        headline: ['STIX Two Text', 'serif'],
         code: ['monospace'],
       },
       colors: {

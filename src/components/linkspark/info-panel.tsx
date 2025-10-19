@@ -17,8 +17,8 @@ export function InfoPanel() {
     <section aria-labelledby="info-panel-heading">
       <div className="glass-card p-6 text-center space-y-4">
         <h2 id="info-panel-heading" className="sr-only">Business Information</h2>
-        <p className="text-sm text-foreground/80">{businessInfo.description}</p>
-        <div className="flex flex-col sm:flex-row justify-center items-center gap-4 text-sm">
+        <p className="text-base text-foreground/80">{businessInfo.description}</p>
+        <div className="flex flex-col sm:flex-row justify-center items-center gap-4 text-base">
           <a
             href={mapUrl}
             target="_blank"

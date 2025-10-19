@@ -57,11 +57,11 @@ export function AnimatedHero() {
       <div className="relative z-10">
         <h1
           id="hero-headline"
-          className="font-headline text-6xl md:text-7xl font-bold tracking-tight text-foreground"
+          className="font-headline text-8xl md:text-9xl font-bold tracking-tight text-foreground"
         >
           {headline}
         </h1>
-        <p className="mt-4 max-w-xs text-sm md:text-base text-foreground/80 font-body">
+        <p className="mt-4 max-w-xs text-base md:text-lg text-foreground/80 font-body">
           {tagline}
         </p>
       </div>

@@ -50,9 +50,9 @@ export const pageData = {
   // ============================================================================
   info: {
     description: "Tehran - Pasaj Ferdowsi - 322",
-    address: "123 Luxury Lane, Metropolis, 10101",
-    phone: "+1 (555) 123-4567",
-    phoneHref: "+15551234567"
+    address: "Tehran - Ferdowsi  -322",
+    phone: "+98 912 8581992",
+    phoneHref: "+98 21 33899765"
   },
 
   // ============================================================================
@@ -60,6 +60,6 @@ export const pageData = {
   // The name of your company for the copyright notice.
   // ============================================================================
   footer: {
-    companyName: "Your Company Name",
+    companyName: "Zeroma Style",
   }
 };

@@ -40,7 +40,7 @@ export function LinkCards() {
                 aria-hidden="true"
               />
               <span className={cn(
-                "flex-grow font-medium",
+                "flex-grow font-medium text-lg",
                 isCustom ? 'text-white' : 'text-foreground'
               )}>
                 {label}
