@@ -31,7 +31,6 @@ export const pageData = {
       label: 'Telegram',
       href: 'https://t.me/your-username',
       Icon: Send,
-      customClasses: 'bg-blue-500 hover:bg-blue-600 text-white',
     },
     {
       label: 'Instagram',
@@ -42,7 +41,6 @@ export const pageData = {
       label: 'WhatsApp',
       href: 'https://wa.me/15551234567', // Use full number with country code
       Icon: MessageCircle,
-      customClasses: 'bg-green-500 hover:bg-green-600 text-white',
     },
   ] as { label: string; href: string; Icon: LucideIcon; customClasses?: string }[],
 
@@ -51,7 +49,7 @@ export const pageData = {
   // Your business description, address, and phone number.
   // ============================================================================
   info: {
-    description: "",
+    description: "Tehran - Pasaj Ferdowsi - 322",
     address: "123 Luxury Lane, Metropolis, 10101",
     phone: "+1 (555) 123-4567",
     phoneHref: "+15551234567"
