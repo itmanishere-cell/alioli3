@@ -1,36 +1,14 @@
-import { Send, Instagram, MessageCircle, ChevronRight, type LucideIcon } from 'lucide-react';
+import { ChevronRight } from 'lucide-react';
 import { cn } from '@/lib/utils';
-import type { ElementType } from 'react';
+import { pageData } from '@/lib/linkspark-data';
 
 // ============================================================================
-// CUSTOMIZATION: Social & Contact Links
+// DATA SOURCE
 // ============================================================================
-// Add, remove, or edit the links in the `links` array below.
-// - `label`: The text displayed on the card.
-// - `href`: The URL the card links to.
-// - `Icon`: The icon from `lucide-react` to display.
-//           (Import new icons from 'lucide-react' as needed).
-// - `customClasses`: (Optional) Add custom Tailwind classes for specific links.
+// This component reads its links from `src/lib/linkspark-data.ts`.
+// To add, remove, or edit links, please modify that file.
 // ============================================================================
-const links: { label: string; href: string; Icon: LucideIcon; customClasses?: string }[] = [
-  {
-    label: 'Telegram',
-    href: 'https://t.me/your-username',
-    Icon: Send,
-    customClasses: 'bg-blue-500 hover:bg-blue-600 text-white rounded-[15px]',
-  },
-  {
-    label: 'Instagram',
-    href: 'https://instagram.com/your-username',
-    Icon: Instagram,
-  },
-  {
-    label: 'WhatsApp',
-    href: 'https://wa.me/15551234567', // Use your full phone number with country code
-    Icon: MessageCircle,
-    customClasses: 'bg-green-500 hover:bg-green-600 text-white rounded-[15px]',
-  },
-];
+const { links } = pageData;
 
 export function LinkCards() {
   return (
@@ -48,7 +26,7 @@ export function LinkCards() {
               target="_blank"
               rel="noopener noreferrer"
               className={cn(
-                "group p-4 flex items-center transition-all duration-300 hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background",
+                "group rounded-[15px] p-4 flex items-center transition-all duration-300 hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background",
                 isCustom
                   ? cn(customClasses, 'border-transparent')
                   : "glass-card hover:border-accent"

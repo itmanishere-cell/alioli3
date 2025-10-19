@@ -2,14 +2,15 @@
 
 import { cn } from "@/lib/utils";
 import { useEffect, useState } from "react";
+import { pageData } from "@/lib/linkspark-data";
 
 // ============================================================================
-// CUSTOMIZATION: Hero Text
+// DATA SOURCE
 // ============================================================================
-// Change the `headline` and `tagline` below to fit your brand.
+// This component reads its text content from `src/lib/linkspark-data.ts`.
+// To edit the headline or tagline, please modify that file.
 // ============================================================================
-const headline = "LinkSpark";
-const tagline = "Elegance in every click. Your digital storefront, perfected.";
+const { headline, tagline } = pageData.hero;
 
 export function AnimatedHero() {
   const [isMounted, setIsMounted] = useState(false);

@@ -1,17 +1,13 @@
 import { MapPin, Phone } from "lucide-react";
+import { pageData } from "@/lib/linkspark-data";
 
 // ============================================================================
-// CUSTOMIZATION: Business Information
+// DATA SOURCE
 // ============================================================================
-// Update the `description`, `address`, and `phone` values below.
-// The address will automatically link to Google Maps.
+// This component reads its content from `src/lib/linkspark-data.ts`.
+// To edit the business info, please modify that file.
 // ============================================================================
-const businessInfo = {
-  description: "Crafting unique digital experiences with passion and precision. We are a creative studio focused on modern design and accessible user experiences.",
-  address: "123 Luxury Lane, Metropolis, 10101",
-  phone: "+1 (555) 123-4567",
-  phoneHref: "+15551234567"
-};
+const businessInfo = pageData.info;
 
 export function InfoPanel() {
   const mapQuery = encodeURIComponent(businessInfo.address);
