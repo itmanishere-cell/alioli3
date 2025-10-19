@@ -12,7 +12,7 @@ export default {
       fontFamily: {
         body: ['Roboto', 'sans-serif'],
         headline: ['STIX Two Text', 'serif'],
-        logo: ['Dynalight', 'cursive'],
+        logo: ['Monsieur La Doulaise', 'cursive'],
         code: ['monospace'],
       },
       colors: {
