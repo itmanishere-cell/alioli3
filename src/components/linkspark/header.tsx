@@ -14,7 +14,7 @@ export function Header() {
   const { profileImageUrl, logoText } = pageData.header;
 
   return (
-    <header className="w-full flex flex-col items-center space-y-4">
+    <header className="w-full flex flex-col items-center space-y-2">
       {profileImageUrl && (
          <div className="relative h-24 w-24">
             <Image
@@ -27,8 +27,8 @@ export function Header() {
             />
          </div>
       )}
-      <div className="flex justify-center" aria-label="LinkSpark Logo">
-        <div className="h-20 w-auto">
+      <div className="flex justify-center pt-2" aria-label="LinkSpark Logo">
+        <div className="h-28 w-auto">
           <Logo text={logoText} />
         </div>
       </div>
