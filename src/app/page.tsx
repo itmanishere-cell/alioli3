@@ -3,6 +3,7 @@ import { AnimatedHero } from "@/components/linkspark/animated-hero";
 import { ImageCarousel } from "@/components/linkspark/image-carousel";
 import { LinkCards } from "@/components/linkspark/link-cards";
 import { InfoPanel } from "@/components/linkspark/info-panel";
+import { FeedbackButton } from "@/components/linkspark/feedback-button";
 import { pageData } from "@/lib/linkspark-data";
 
 // ============================================================================
@@ -45,6 +46,7 @@ export default function LinkSparkPage() {
           </footer>
         </div>
       </main>
+      <FeedbackButton />
     </div>
   );
 }
