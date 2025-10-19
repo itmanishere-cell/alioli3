@@ -12,6 +12,7 @@ export default {
       fontFamily: {
         body: ['Roboto', 'sans-serif'],
         headline: ['STIX Two Text', 'serif'],
+        logo: ['Dynalight', 'cursive'],
         code: ['monospace'],
       },
       colors: {

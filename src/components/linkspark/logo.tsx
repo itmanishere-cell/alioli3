@@ -20,11 +20,11 @@ export function Logo({ text = "LinkSpark" }: { text?: string }) {
         y="50%"
         dominantBaseline="middle"
         textAnchor="middle"
-        fontFamily="Roboto, sans-serif"
-        fontSize="32"
-        fontWeight="bold"
+        className="font-logo"
+        fontSize="40"
+        fontWeight="normal"
         fill="url(#logo-gradient)"
-        letterSpacing="-1.5"
+        letterSpacing="0"
       >
         {text}
       </text>
