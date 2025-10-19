@@ -28,7 +28,7 @@ export function Header() {
          </div>
       )}
       <div className="flex justify-center" aria-label="LinkSpark Logo">
-        <div className="h-14 w-auto">
+        <div className="h-20 w-auto">
           <Logo text={logoText} />
         </div>
       </div>
